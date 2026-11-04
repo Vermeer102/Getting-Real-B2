@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <help_text/>
+  <zoom_level>10</zoom_level>
+  <!-- Systemgrænse: Getting Real (cykelværkstedets system) -->
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>220</x>
+      <y>70</y>
+      <w>450</w>
+      <h>300</h>
+    </coordinates>
+    <panel_attributes>Getting Real</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <!-- Primær aktør -->
+  <element>
+    <id>UMLActor</id>
+    <coordinates>
+      <x>20</x>
+      <y>140</y>
+      <w>120</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>Medarbejder</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <!-- UC1 -->
+  <element>
+    <id>UMLUseCase</id>
+    <coordinates>
+      <x>350</x>
+      <y>170</y>
+      <w>220</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>UC1: Registrer kunde</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <!-- Association mellem aktør og use case -->
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>70</x>
+      <y>180</y>
+      <w>290</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=-</panel_attributes>
+    <additional_attributes>10.0;20.0;280.0;20.0</additional_attributes>
+  </element>
+</diagram>

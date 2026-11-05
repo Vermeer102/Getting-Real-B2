@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="15.1">
-  <zoom_level>10</zoom_level>
+  <zoom_level>15</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>120</x>
-      <y>170</y>
-      <w>110</w>
-      <h>130</h>
+      <x>300</x>
+      <y>300</y>
+      <w>225</w>
+      <h>210</h>
     </coordinates>
     <panel_attributes>Kunde
 --
@@ -16,16 +16,17 @@ telefon nummer
 e-mail
 adresse
 post nummer
-by</panel_attributes>
+by
+ansvarlig medarbejder</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>330</x>
-      <y>170</y>
-      <w>100</w>
-      <h>60</h>
+      <x>615</x>
+      <y>300</y>
+      <w>150</w>
+      <h>90</h>
     </coordinates>
     <panel_attributes>Medarbejder
 --

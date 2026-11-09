@@ -23,7 +23,7 @@ ansvarlig medarbejder</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>615</x>
+      <x>735</x>
       <y>300</y>
       <w>150</w>
       <h>90</h>
@@ -32,5 +32,19 @@ ansvarlig medarbejder</panel_attributes>
 --
 navn</panel_attributes>
     <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>510</x>
+      <y>330</y>
+      <w>255</w>
+      <h>75</h>
+    </coordinates>
+    <panel_attributes>m1=0..*
+m2=1
+lt=-
+</panel_attributes>
+    <additional_attributes>10.0;20.0;150.0;20.0</additional_attributes>
   </element>
 </diagram>

@@ -27,7 +27,7 @@
         <Button x:Name="btnCancel" Content="Annuller" HorizontalAlignment="Left" Margin="416,332,0,0" VerticalAlignment="Top" Height="24" Width="70" Click="btnCancel_Click"/>
         <Label Content="Registrer kunde" HorizontalAlignment="Left" VerticalAlignment="Top" Height="47" Width="165" FontSize="20" FontWeight="Bold"/>
         <Label Content="Kundeoplysninger" HorizontalAlignment="Left" VerticalAlignment="Top" Height="47" Width="165" FontSize="17" Margin="88,55,0,0" FontWeight="Bold"/>
-        <ComboBox x:Name="cbCreatedBy" ItemsSource="{Binding coworkerRepo.ToList()}" HorizontalAlignment="Left" Margin="300,257,0,0" VerticalAlignment="Top" Width="186" SelectionChanged="ComboBox_SelectionChanged">
+        <ComboBox x:Name="cbCreatedBy" ItemsSource="{Binding Coworkers}" HorizontalAlignment="Left" Margin="300,257,0,0" VerticalAlignment="Top" Width="186" SelectionChanged="ComboBox_SelectionChanged">
         </ComboBox>
 
     </Grid>

@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace UC1
+{
+    public class CustomerAlreadyExistsException : Exception
+    {
+        //Exception to be used if customer ID is already assigned to another customer, when creating a new customer.
+        public CustomerAlreadyExistsException(int customerId) : base($"A customer is already assigned the customer ID {customerId}.")
+        {
+        }
+    }
+}

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLUseCase</id>
+    <coordinates>
+      <x>70</x>
+      <y>220</y>
+      <w>240</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>Anette
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLUseCase</id>
+    <coordinates>
+      <x>560</x>
+      <y>270</y>
+      <w>240</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>Per Petersen
+12345678
+Perpetersen@email.dk
+Seebladsgade 1
+5000
+Odense C
+Anette
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>300</x>
+      <y>280</y>
+      <w>280</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>lt=-</panel_attributes>
+    <additional_attributes>260.0;60.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLUseCase</id>
+    <coordinates>
+      <x>550</x>
+      <y>120</y>
+      <w>240</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>Kim Kimsen
+87654321
+Kimkimsen@email.dk
+Seebladsgade 2
+5000
+Odense C
+Anette
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>300</x>
+      <y>180</y>
+      <w>270</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>lt=-</panel_attributes>
+    <additional_attributes>250.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLUseCase</id>
+    <coordinates>
+      <x>70</x>
+      <y>410</y>
+      <w>240</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>Peter
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Text</id>
+    <coordinates>
+      <x>640</x>
+      <y>80</y>
+      <w>60</w>
+      <h>150</h>
+    </coordinates>
+    <panel_attributes>Kunde
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Text</id>
+    <coordinates>
+      <x>150</x>
+      <y>80</y>
+      <w>90</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>Medarbejder
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

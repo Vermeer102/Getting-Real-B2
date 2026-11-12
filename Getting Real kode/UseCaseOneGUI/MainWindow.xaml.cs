@@ -17,12 +17,14 @@ namespace UseCaseOneGUI
     /// </summary>
     public partial class MainWindow : Window
     {
+        //The controller is a field because it is used in the other methods too, the repositories are only needed in the constructor
         CustomerController customerController;
         public MainWindow()
         {
             InitializeComponent();
             CustomerRepository customerRepository = new CustomerRepository();
             CoworkerRepository coworkerRepository = new CoworkerRepository();
+            //Two coworkers and one customer are added from the start as test data
             coworkerRepository.AddCoworkerToList(new Coworker("Peter", 100));
             coworkerRepository.AddCoworkerToList(new Coworker("Anette", 200));
             customerController = new CustomerController(customerRepository, coworkerRepository);
@@ -34,11 +36,13 @@ namespace UseCaseOneGUI
         private void btnRegisterCustomer_Click(object sender, RoutedEventArgs e)
         {
             RegisterCustomerDialog registerCustomerDialog = new RegisterCustomerDialog(customerController);
+            //ShowDialog is true when the customer is saved, then the list is updated
             if (registerCustomerDialog.ShowDialog() == true)
             {
                 UpdateCustomerList();
             }
         }
+        //Shows the customers in the datagrid
         private void UpdateCustomerList()
         {
             dgShowListOfCustomers.ItemsSource = customerController.GetAllCustomers();

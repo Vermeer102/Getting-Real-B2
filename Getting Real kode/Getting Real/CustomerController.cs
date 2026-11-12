@@ -11,7 +11,9 @@ namespace UC1
         private readonly ICustomerRepository customerRepo;
 
         public ICoworkerRepository coworkerRepo { get; set; }
+        //The coworkers are used in the combobox in the dialog
         public List<Coworker> Coworkers { get; set; }
+        //The controller gets the repositories as interfaces, so it does not depend on the specific classes
         public CustomerController(ICustomerRepository customerRepo, ICoworkerRepository coworkerRepo)
         {
             this.customerRepo = customerRepo;

@@ -15,7 +15,7 @@ namespace UC1
         {
             get { return customers.Count; }
         }
-        //Add a customer to the list. Does not add if customer ID is already in use.
+        //Add a customer to the list. Does not add if the phone number is already in use.
         public void AddCustomerToList(Customer customer)
         {
             bool exists = false;

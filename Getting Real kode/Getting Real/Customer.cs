@@ -13,6 +13,7 @@ namespace UC1
         public string Address { get; set; }
         public int? PostalCode { get; set; }
         public string City { get; set; }
+        public int CustomerId { get; }
         public Customer(Coworker createdBy, string name, string phoneNumber, string email, string address, int? postalCode, string city)
         {
             CreatedBy = createdBy;

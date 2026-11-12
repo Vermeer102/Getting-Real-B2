@@ -28,7 +28,7 @@ namespace UseCaseOneGUI
 
         private void btnOk_Click(object sender, RoutedEventArgs e)
         {
-
+            
             try
             {
                 controller.RegisterCustomer(cbCreatedBy.Text, tbName.Text, $"+45 {tbPhoneNumber.Text}", tbEmail.Text, tbAddress.Text, int.Parse(tbPostalCode.Text), tbCity.Text);
@@ -51,6 +51,32 @@ namespace UseCaseOneGUI
         private void btnCancel_Click(object sender, RoutedEventArgs e)
         {
             DialogResult = false;
+        }
+        private void UpdateSaveButton()
+        {
+           if (!string.IsNullOrWhiteSpace(tbName.Text) && !string.IsNullOrWhiteSpace(tbPhoneNumber.Text) && cbCreatedBy.SelectedItem != null)
+            {
+                btnOk.IsEnabled = true;
+            }
+           else
+            {
+                btnOk.IsEnabled = false;
+            }
+        }
+
+        private void tbName_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            UpdateSaveButton();
+        }
+
+        private void tbPhoneNumber_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            UpdateSaveButton();
+        }
+
+        private void cbCreatedBy_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            UpdateSaveButton();
         }
     }
 }

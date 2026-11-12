@@ -7,6 +7,23 @@
         xmlns:UC1="clr-namespace:UC1;assembly=UC1" x:Class="UseCaseOneGUI.RegisterCustomerDialog"
         mc:Ignorable="d"
         Title="RegisterCustomerDialog" Height="450" Width="600">
+    <Window.Resources>
+        <Style TargetType="TextBox">
+            <Setter Property="Background" Value="#FFE8E8E8"/>
+            <Style.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="5"/>
+                </Style>
+            </Style.Resources>
+        </Style>
+        <Style TargetType="Button">
+            <Style.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="5"/>
+                </Style>
+            </Style.Resources>
+        </Style>
+    </Window.Resources>
     <Grid>
         <Border BorderBrush="Black" BorderThickness="1" HorizontalAlignment="Center" Height="330" VerticalAlignment="Center" Width="482"/>
         <Label Content="Navn:*" HorizontalAlignment="Left" Margin="97,102,0,0" VerticalAlignment="Top"/>
@@ -15,20 +32,20 @@
         <Label Content="Adresse:" HorizontalAlignment="Left" Margin="97,195,0,0" VerticalAlignment="Top"/>
         <Label Content="Postnr og by:" HorizontalAlignment="Left" Margin="97,226,0,0" VerticalAlignment="Top"/>
         <Label Content="Oprettet af (medarbejder):*" HorizontalAlignment="Left" Margin="97,255,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="tbName" HorizontalAlignment="Left" Margin="271,106,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="186" Background="#FFE8E8E8"/>
-        <TextBox x:Name="tbPhoneNumber" HorizontalAlignment="Left" Margin="294,137,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="163" Background="#FFE8E8E8"/>
+        <TextBox x:Name="tbName" HorizontalAlignment="Left" Margin="271,106,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="186" Background="#FFE8E8E8" TextChanged="tbName_TextChanged"/>
+        <TextBox x:Name="tbPhoneNumber" HorizontalAlignment="Left" Margin="294,137,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="163" Background="#FFE8E8E8" TextChanged="tbPhoneNumber_TextChanged"/>
         <TextBox x:Name="tbEmail" HorizontalAlignment="Left" Margin="271,168,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="186" Background="#FFE8E8E8"/>
         <TextBox x:Name="tbAddress" HorizontalAlignment="Left" Margin="271,199,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="186" Background="#FFE8E8E8"/>
         <TextBox x:Name="tbCity" HorizontalAlignment="Left" Margin="334,230,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="123" Background="#FFE8E8E8"/>
-        <TextBox x:Name="tbPostalCode" Margin="271,230,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Background="#FFE8E8E8" HorizontalAlignment="Left" Width="58" TextChanged="tbPostalCode_TextChanged"/>
-        <Button x:Name="btnOk" Content="Gem kunde" HorizontalAlignment="Left" Margin="294,332,0,0" VerticalAlignment="Top" Height="24" Width="70" Click="btnOk_Click" Background="#FF6B6B6B" Foreground="White" BorderBrush="#FF070606"/>
+        <Button x:Name="btnOk" Content="Gem kunde" HorizontalAlignment="Left" Margin="294,332,0,0" VerticalAlignment="Top" Height="24" Width="70" Click="btnOk_Click" Background="#FF6B6B6B" Foreground="White" BorderBrush="#FF070606" IsEnabled="False"/>
+        <TextBox x:Name="tbPostalCode" Margin="271,230,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Background="#FFE8E8E8" HorizontalAlignment="Left" Width="58"/>
         <Button x:Name="btnCancel" Content="Annuller" HorizontalAlignment="Left" Margin="387,332,0,0" VerticalAlignment="Top" Height="24" Width="70" Click="btnCancel_Click" Background="White"/>
         <Label Content="Registrer kunde" HorizontalAlignment="Left" VerticalAlignment="Top" Height="47" Width="166" FontSize="20" FontWeight="Bold" Margin="40,0,0,0"/>
         <Label Content="Kundeoplysninger" HorizontalAlignment="Left" VerticalAlignment="Top" Height="47" Width="165" FontSize="17" Margin="59,55,0,0" FontWeight="Bold"/>
-        <ComboBox x:Name="cbCreatedBy" ItemsSource="{Binding Coworkers}" HorizontalAlignment="Left" Margin="271,257,0,0" VerticalAlignment="Top" Width="186" SelectionChanged="ComboBox_SelectionChanged"/>
+        <ComboBox x:Name="cbCreatedBy" ItemsSource="{Binding Coworkers}" HorizontalAlignment="Left" Margin="271,257,0,0" VerticalAlignment="Top" Width="186" SelectionChanged="cbCreatedBy_SelectionChanged"/>
         <Image HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="43" Source="/image-removebg-preview.png" Margin="7,4,0,0"/>
         <Label Content="+45" HorizontalAlignment="Left" Margin="262,133,0,0" VerticalAlignment="Top"/>
-        <Label Content="*krævet" HorizontalAlignment="Left" Margin="99,318,0,0" VerticalAlignment="Top"/>
+        <Label Content="*Skal udfyldes" HorizontalAlignment="Left" Margin="99,318,0,0" VerticalAlignment="Top"/>
 
     </Grid>
 </Window>

@@ -14,6 +14,7 @@ namespace UC1
         public int? PostalCode { get; set; }
         public string City { get; set; }
         public int CustomerId { get; }
+        public DateTime DateOfCreation { get; }
         public Customer(Coworker createdBy, string name, string phoneNumber, string email, string address, int? postalCode, string city)
         {
             CreatedBy = createdBy;
@@ -23,7 +24,9 @@ namespace UC1
             Address = address;
             PostalCode = postalCode;
             City = city;
+            DateOfCreation = DateTime.Now.Date;
         }
+
         //Copies all properties from another customer into this one. Placed in Customer, because the class knows its own properties (Information Expert), so UpdateCustomer in the repository does not need to.
         public void UpdateFrom(Customer other)
         {

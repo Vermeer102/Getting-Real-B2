@@ -5,20 +5,39 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:UseCaseOneGUI"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Kunder" Height="800" Width="1100">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Style.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="7"/>
+                </Style>
+            </Style.Resources>
+        </Style>
+    </Window.Resources>
     <Grid>
-        <Label Content="Kunder" HorizontalAlignment="Left" Margin="59,32,0,0" VerticalAlignment="Top" Height="31" Width="113" FontSize="18" RenderTransformOrigin="0.006,0.861"/>
-        <Button x:Name="btnRegisterCustomer" Content="Registrer ny kunde" HorizontalAlignment="Left" Margin="628,363,0,0" VerticalAlignment="Top" Height="44" Width="113" Click="btnRegisterCustomer_Click"/>
-        <DataGrid x:Name="dgShowListOfCustomers" AutoGenerateColumns="False" IsReadOnly="True" Height="282" VerticalAlignment="Top" HorizontalAlignment="Left" Width="682" Margin="59,75,0,0">
+        <Label Content="Kunder" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="54,28,0,0" FontSize="18"/>
+
+        <DataGrid x:Name="dgShowListOfCustomers" AutoGenerateColumns="False" IsReadOnly="True"
+                  HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,68,0,0"
+                  Width="976" Height="536">
             <DataGrid.Columns>
-                <DataGridTextColumn Header="Navn" Binding="{Binding Name}"/>
-                <DataGridTextColumn Header="Telefon nr" Binding="{Binding PhoneNumber}"/>
-                <DataGridTextColumn Header="Adresse" Binding="{Binding Address}"/>
-                <DataGridTextColumn Header="E-Mail" Binding="{Binding Email}"/>
-                <DataGridTextColumn Header="By" Binding="{Binding City}"/>
-                <DataGridTextColumn Header="Post nummer" Binding="{Binding PostalCode}"/>
-                <DataGridTextColumn Header="Oprettet af (medarbejder)" Binding="{Binding CreatedBy}"/>
+                <DataGridTextColumn Header="Navn" Binding="{Binding Name}" Width="2*"/>
+                <DataGridTextColumn Header="Telefon nr" Binding="{Binding PhoneNumber}" Width="1.2*"/>
+                <DataGridTextColumn Header="Adresse" Binding="{Binding Address}" Width="2*"/>
+                <DataGridTextColumn Header="E-Mail" Binding="{Binding Email}" Width="2*"/>
+                <DataGridTextColumn Header="By" Binding="{Binding City}" Width="1.2*"/>
+                <DataGridTextColumn Header="Post nummer" Binding="{Binding PostalCode}" Width="*"/>
+                <DataGridTextColumn Header="Oprettet af (medarbejder)" Binding="{Binding CreatedBy}" Width="1.6*"/>
+                <DataGridTextColumn Header="Dato for oprettelse" Binding="{Binding DateOfCreation, StringFormat=d}" Width="1.2*"/>
             </DataGrid.Columns>
         </DataGrid>
+
+        <Button x:Name="btnUpdateCostumer" Content="Opdater kunde oplysninger"
+                HorizontalAlignment="Left" VerticalAlignment="Top" Margin="710,624,0,0"
+                Width="160" Height="40"/>
+        <Button x:Name="btnRegisterCustomer" Content="Registrer ny kunde"
+                HorizontalAlignment="Left" VerticalAlignment="Top" Margin="880,624,0,0"
+                Width="150" Height="40" Click="btnRegisterCustomer_Click"/>
     </Grid>
 </Window>

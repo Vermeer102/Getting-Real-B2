@@ -1,0 +1,52 @@
+<diagram program="umletino" version="15.1"><zoom_level>5</zoom_level><element><id>UMLClass</id><coordinates><x>285</x><y>315</y><w>175</w><h>95</h></coordinates><panel_attributes>Cykel
+--
++ Mærke: string
++ Model : string
++ Farve : string
++ StelNummer: string
+--
++ &lt;&lt; constructor&gt;&gt; Cykel(mærke:string, model : string,
+ farve: string, stemnummer: string)
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>30</x><y>315</y><w>190</w><h>95</h></coordinates><panel_attributes>Kunde
+--
++ Navn : string
++ Telefonnummer: string
++ Email : string
++ Adresse : string
++ Postnummer : string
++ By : string
+--
++ &lt;&lt;constructor&gt;&gt; Kunde( navn : string, telefonnummer: string,
+email : string, adresse : string, postnummer : string, by : string</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>525</x><y>315</y><w>165</w><h>95</h></coordinates><panel_attributes>Repartionsopgave
+--
+-  sagsnummer : int
+-  beskrivelse : string 
+-  dato : DateTime
+--
++ &lt;&lt;constructor&gt;&gt; Reparationsopgaver(beskrivelse : string, 
+dato : Datetime) 
++ OpretSagsnummer() : int</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>755</x><y>315</y><w>145</w><h>95</h></coordinates><panel_attributes>--
+Medarbejder
+--
+- navn : string
+--
++ &lt;&lt;constructor&gt;&gt; Medarbejder( navn : string)
++ GetNavn() : string</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>215</x><y>345</y><w>80</w><h>25</h></coordinates><panel_attributes>0..*
+lt=-
+1</panel_attributes><additional_attributes>10;20;140;20</additional_attributes></element><element><id>Relation</id><coordinates><x>455</x><y>345</y><w>80</w><h>25</h></coordinates><panel_attributes>0..*
+lt=-
+1</panel_attributes><additional_attributes>10;20;140;20</additional_attributes></element><element><id>Relation</id><coordinates><x>685</x><y>340</y><w>80</w><h>25</h></coordinates><panel_attributes>1
+lt=-
+0..*</panel_attributes><additional_attributes>10;20;140;20</additional_attributes></element><element><id>Relation</id><coordinates><x>205</x><y>405</y><w>575</w><h>40</h></coordinates><panel_attributes>1
+lt=-
+0..*</panel_attributes><additional_attributes>10;20;10;50;1130;50;1130;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>400</x><y>155</y><w>175</w><h>95</h></coordinates><panel_attributes>--
+RegistreringsController
+--
++ RegistrerCykel(stelnummer : string,
+  farve : string,
+  mærke : string,
+  reparationsbehov : string) : void
++ VisRegistreredeOplysninger() : void
++ GodkendOplysninger() : bool
++ VisBekræftelse(sagsnummer : int ) : void
++ UdskrivLabel(sagsnummer : int ) : void</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>425</x><y>245</y><w>15</w><h>80</h></coordinates><panel_attributes>lt=-&gt;</panel_attributes><additional_attributes>10;10;10;140</additional_attributes></element><element><id>Relation</id><coordinates><x>545</x><y>245</y><w>15</w><h>80</h></coordinates><panel_attributes>lt=-&gt;</panel_attributes><additional_attributes>10;10;10;140</additional_attributes></element><element><id>Relation</id><coordinates><x>170</x><y>190</y><w>240</w><h>135</h></coordinates><panel_attributes>lt=&lt;-</panel_attributes><additional_attributes>10;250;10;10;460;10</additional_attributes></element></diagram>

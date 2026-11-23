@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>7</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>343</x>
+      <y>602</y>
+      <w>245</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>Coworker
+--
++ Name: string
++ CoworkerId: int {readOnly}
+--
++ &lt;&lt;constructor&gt;&gt; Coworker(name:string, coworkerId:int)
++ &lt;&lt;override&gt;&gt; ToString(): string</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>819</x>
+      <y>343</y>
+      <w>161</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>* stands for: 
+createdByName:string, 
+name:string,  phoneNumber:string,
+email:string, address:string, 
+postalCode:int[0..1], city:string,
+bg=white</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1036</x>
+      <y>679</y>
+      <w>56</w>
+      <h>21</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;60.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>763</x>
+      <y>609</y>
+      <w>280</w>
+      <h>147</h>
+    </coordinates>
+    <panel_attributes>Customer
+--
++ Name: string
++ PhoneNumber: string
++ Email: string
++ Address: string
++ PostalCode: int[0..1]
++ City: string
++ CustomerId: int {readOnly}
++ DateOfCreation: DateTime {readOnly}
+--
++ &lt;&lt;constructor&gt;&gt; Customer(*)
++ UpdateFrom(other: Customer): void
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>336</x>
+      <y>434</y>
+      <w>252</w>
+      <h>91</h>
+    </coordinates>
+    <panel_attributes>CoworkerRepository
+--
++ Count: int {readOnly}
+--
++ AddCoworkerToList(coworker:Coworker): void
++ GetCoworker(coworkerId:int): Coworker
++ GetAllCoworkers(): List&lt;Coworker&gt;
++ FindCoworkersByName(name:string): List&lt;Coworker&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>427</x>
+      <y>518</y>
+      <w>70</w>
+      <h>98</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=0..*
+r1=- coworkers
+</panel_attributes>
+    <additional_attributes>10.0;120.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>749</x>
+      <y>441</y>
+      <w>308</w>
+      <h>105</h>
+    </coordinates>
+    <panel_attributes>CustomerRepository
+--
++ Count: int {readOnly}
+--
++ AddCustomerToList(customer:Customer): void
++ RemoveCustomerFromList(phoneNumber:string): void
++ GetCustomerByPhoneNumber(phoneNumber:string): Customer
++ GetAllCustomers(): List&lt;Customer&gt;
++ UpdateCustomer(customer:Customer): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>896</x>
+      <y>539</y>
+      <w>70</w>
+      <h>84</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=0..*
+r1=- customers</panel_attributes>
+    <additional_attributes>10.0;100.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>420</x>
+      <y>217</y>
+      <w>490</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>CustomerController
+--
+
+--
++ &lt;&lt;constructor&gt;&gt; CustomerController(customerRepo:ICustomerRepository, coworkerRepo:ICoworkerRepository)
++ RegisterCustomer(*): void
++ GetAllCustomers(): List&lt;Customer&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>896</x>
+      <y>280</y>
+      <w>21</w>
+      <h>77</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>1078</x>
+      <y>651</y>
+      <w>161</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>* stands for: 
+createdBy:Coworker, 
+name:string,  phoneNumber:string,
+email:string, address:string, 
+postalCode:int[0..1], city:string,
+bg=white</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1148</x>
+      <y>441</y>
+      <w>294</w>
+      <h>105</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;interface&gt;&gt;
+ICustomerRepository
+--
++ Count: int {readOnly}
+--
++ AddCustomerToList(customer:Customer): void
++ RemoveCustomerFromList(phoneNumber:string): void
++ GetCustomerByPhoneNumber(phoneNumber:string): Customer
++ GetAllCustomers(): List&lt;Customer&gt;
++ UpdateCustomer(customer:Customer): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>434</y>
+      <w>252</w>
+      <h>91</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;interface&gt;&gt;
+ICoworkerRepository
+--
++ Count: int {readOnly}
+--
++ AddCoworkerToList(coworker:Coworker): void
++ GetCoworker(coworkerId:int): Coworker
++ GetAllCoworkers(): List&lt;Coworker&gt;
++ FindCoworkersByName(name:string): List&lt;Coworker&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1050</x>
+      <y>483</y>
+      <w>112</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>lt=.&gt;&gt;
+Implements</panel_attributes>
+    <additional_attributes>10.0;20.0;140.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>245</x>
+      <y>469</y>
+      <w>105</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>lt=.&gt;&gt;
+Implements</panel_attributes>
+    <additional_attributes>130.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>581</x>
+      <y>623</y>
+      <w>196</w>
+      <h>35</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=1
+r1=+ CreatedBy</panel_attributes>
+    <additional_attributes>10.0;20.0;260.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>98</x>
+      <y>245</y>
+      <w>336</w>
+      <h>203</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=1
+r1=+ CoworkerRepo</panel_attributes>
+    <additional_attributes>10.0;270.0;10.0;10.0;460.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>903</x>
+      <y>245</y>
+      <w>511</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=1
+r1=- customerRepo {readOnly}</panel_attributes>
+    <additional_attributes>540.0;280.0;540.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>497</x>
+      <y>280</y>
+      <w>147</w>
+      <h>336</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=0..*
+r1=+ Coworkers</panel_attributes>
+    <additional_attributes>10.0;460.0;10.0;400.0;190.0;400.0;190.0;10.0</additional_attributes>
+  </element>
+</diagram>

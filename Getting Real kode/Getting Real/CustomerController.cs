@@ -10,20 +10,20 @@ namespace UC1
     {
         private readonly ICustomerRepository customerRepo;
 
-        public ICoworkerRepository coworkerRepo { get; set; }
+        public ICoworkerRepository CoworkerRepo { get; set; }
         //The coworkers are used in the combobox in the dialog
         public List<Coworker> Coworkers { get; set; }
         //The controller gets the repositories as interfaces, so it does not depend on the specific classes
         public CustomerController(ICustomerRepository customerRepo, ICoworkerRepository coworkerRepo)
         {
             this.customerRepo = customerRepo;
-            this.coworkerRepo = coworkerRepo;
+            this.CoworkerRepo = coworkerRepo;
             Coworkers = coworkerRepo.GetAllCoworkers();
         }
         //Registers a new customer with the responsible coworker found by name. Throws CoworkerNameNotFoundException if no coworker has the name, and MoreThanOneCoworkerNameFoundException if several do.
         public void RegisterCustomer(string createdByName, string name, string phoneNumber, string email, string address, int? postalCode, string city)
         {
-            List<Coworker> foundCoworkersByName = coworkerRepo.FindCoworkersByName(createdByName);
+            List<Coworker> foundCoworkersByName = CoworkerRepo.FindCoworkersByName(createdByName);
             if (foundCoworkersByName.Count == 0)
             {
                 throw new CoworkerNameNotFoundException(createdByName);

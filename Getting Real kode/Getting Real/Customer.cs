@@ -23,7 +23,7 @@ namespace UC1
             Email = email;
             Address = address;
             PostalCode = postalCode;
-            City = city;
+            City = city; 
             DateOfCreation = DateTime.Now.Date;
         }
 

@@ -8,9 +8,10 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-using UC1;
+using GettingReal.Models;
+using GettingReal.ViewModels;
 
-namespace UseCaseOneGUI
+namespace GettingReal.Views
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

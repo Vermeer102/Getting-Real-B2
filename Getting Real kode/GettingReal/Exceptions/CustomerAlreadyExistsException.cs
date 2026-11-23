@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace UC1
+namespace GettingReal.Exceptions
 {
     public class CustomerAlreadyExistsException : Exception
     {

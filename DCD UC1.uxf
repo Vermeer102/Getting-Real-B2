@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="15.1">
-  <zoom_level>7</zoom_level>
+  <zoom_level>8</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>343</x>
-      <y>602</y>
-      <w>245</w>
-      <h>70</h>
+      <x>424</x>
+      <y>440</y>
+      <w>280</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>Coworker
 --
@@ -21,10 +21,10 @@
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>819</x>
-      <y>343</y>
-      <w>161</w>
-      <h>70</h>
+      <x>968</x>
+      <y>144</y>
+      <w>184</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>* stands for: 
 createdByName:string, 
@@ -37,10 +37,10 @@ bg=white</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1036</x>
-      <y>679</y>
-      <w>56</w>
-      <h>21</h>
+      <x>1216</x>
+      <y>528</y>
+      <w>64</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>10.0;10.0;60.0;10.0</additional_attributes>
@@ -48,10 +48,10 @@ bg=white</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>763</x>
-      <y>609</y>
-      <w>280</w>
-      <h>147</h>
+      <x>904</x>
+      <y>448</y>
+      <w>320</w>
+      <h>168</h>
     </coordinates>
     <panel_attributes>Customer
 --
@@ -73,17 +73,17 @@ bg=white</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>336</x>
-      <y>434</y>
-      <w>252</w>
-      <h>91</h>
+      <x>384</x>
+      <y>248</y>
+      <w>472</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>CoworkerRepository
 --
 + Count: int {readOnly}
 --
-+ AddCoworkerToList(coworker:Coworker): void
-+ GetCoworker(coworkerId:int): Coworker
++ AddCoworkerToList(coworker:Coworker): void {exception CoworkerAlreadyExistsException}
++ GetCoworker(coworkerId:int): Coworker {exception CoworkerNotFoundException}
 + GetAllCoworkers(): List&lt;Coworker&gt;
 + FindCoworkersByName(name:string): List&lt;Coworker&gt;</panel_attributes>
     <additional_attributes/>
@@ -91,10 +91,10 @@ bg=white</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>427</x>
-      <y>518</y>
-      <w>70</w>
-      <h>98</h>
+      <x>488</x>
+      <y>344</y>
+      <w>80</w>
+      <h>112</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=0..*
@@ -105,29 +105,29 @@ r1=- coworkers
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>749</x>
-      <y>441</y>
-      <w>308</w>
-      <h>105</h>
+      <x>888</x>
+      <y>256</y>
+      <w>544</w>
+      <h>120</h>
     </coordinates>
     <panel_attributes>CustomerRepository
 --
 + Count: int {readOnly}
 --
-+ AddCustomerToList(customer:Customer): void
-+ RemoveCustomerFromList(phoneNumber:string): void
-+ GetCustomerByPhoneNumber(phoneNumber:string): Customer
++ AddCustomerToList(customer:Customer): void {exception CustomerAlreadyExistsException}
++ RemoveCustomerFromList(phoneNumber:string): void {exception CustomerNotFoundException}
++ GetCustomerByPhoneNumber(phoneNumber:string): Customer {exception CustomerNotFoundException}
 + GetAllCustomers(): List&lt;Customer&gt;
-+ UpdateCustomer(customer:Customer): void</panel_attributes>
++ UpdateCustomer(customer:Customer): void {exception CustomerNotFoundException}</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>896</x>
-      <y>539</y>
-      <w>70</w>
-      <h>84</h>
+      <x>1056</x>
+      <y>368</y>
+      <w>80</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=0..*
@@ -137,27 +137,27 @@ r1=- customers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>420</x>
-      <y>217</y>
-      <w>490</w>
-      <h>70</h>
+      <x>512</x>
+      <y>0</y>
+      <w>624</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>CustomerController
 --
 
 --
 + &lt;&lt;constructor&gt;&gt; CustomerController(customerRepo:ICustomerRepository, coworkerRepo:ICoworkerRepository)
-+ RegisterCustomer(*): void
++ RegisterCustomer(*): void {exception CoworkerNameNotFoundException, MoreThanOneCoworkerNameFoundException}
 + GetAllCustomers(): List&lt;Customer&gt;</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>896</x>
-      <y>280</y>
-      <w>21</w>
-      <h>77</h>
+      <x>1056</x>
+      <y>72</y>
+      <w>24</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
@@ -165,10 +165,10 @@ r1=- customers</panel_attributes>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>1078</x>
-      <y>651</y>
-      <w>161</w>
-      <h>70</h>
+      <x>1264</x>
+      <y>496</y>
+      <w>184</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>* stands for: 
 createdBy:Coworker, 
@@ -181,10 +181,10 @@ bg=white</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1148</x>
-      <y>441</y>
-      <w>294</w>
-      <h>105</h>
+      <x>1528</x>
+      <y>256</y>
+      <w>336</w>
+      <h>120</h>
     </coordinates>
     <panel_attributes>&lt;&lt;interface&gt;&gt;
 ICustomerRepository
@@ -202,9 +202,9 @@ ICustomerRepository
     <id>UMLClass</id>
     <coordinates>
       <x>0</x>
-      <y>434</y>
-      <w>252</w>
-      <h>91</h>
+      <y>248</y>
+      <w>288</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>&lt;&lt;interface&gt;&gt;
 ICoworkerRepository
@@ -220,22 +220,22 @@ ICoworkerRepository
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1050</x>
-      <y>483</y>
-      <w>112</w>
-      <h>28</h>
+      <x>1424</x>
+      <y>304</y>
+      <w>120</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=.&gt;&gt;
 Implements</panel_attributes>
-    <additional_attributes>10.0;20.0;140.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;130.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>245</x>
-      <y>469</y>
-      <w>105</w>
-      <h>28</h>
+      <x>280</x>
+      <y>288</y>
+      <w>120</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=.&gt;&gt;
 Implements</panel_attributes>
@@ -244,10 +244,10 @@ Implements</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>581</x>
-      <y>623</y>
-      <w>196</w>
-      <h>35</h>
+      <x>696</x>
+      <y>464</y>
+      <w>224</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=1
@@ -257,40 +257,207 @@ r1=+ CreatedBy</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>98</x>
-      <y>245</y>
-      <w>336</w>
-      <h>203</h>
+      <x>112</x>
+      <y>32</y>
+      <w>416</w>
+      <h>232</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=1
 r1=+ CoworkerRepo</panel_attributes>
-    <additional_attributes>10.0;270.0;10.0;10.0;460.0;10.0</additional_attributes>
+    <additional_attributes>10.0;270.0;10.0;10.0;500.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>903</x>
-      <y>245</y>
-      <w>511</w>
-      <h>210</h>
+      <x>1128</x>
+      <y>32</y>
+      <w>704</w>
+      <h>240</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=1
 r1=- customerRepo {readOnly}</panel_attributes>
-    <additional_attributes>540.0;280.0;540.0;10.0;10.0;10.0</additional_attributes>
+    <additional_attributes>690.0;280.0;690.0;10.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>497</x>
-      <y>280</y>
-      <w>147</w>
-      <h>336</h>
+      <x>600</x>
+      <y>72</y>
+      <w>280</w>
+      <h>384</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=0..*
 r1=+ Coworkers</panel_attributes>
-    <additional_attributes>10.0;460.0;10.0;400.0;190.0;400.0;190.0;10.0</additional_attributes>
+    <additional_attributes>10.0;460.0;10.0;360.0;330.0;360.0;330.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1408</x>
+      <y>840</y>
+      <w>80</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>Exception</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1024</x>
+      <y>880</y>
+      <w>336</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>CoworkerNameNotFoundException
+--
+
+--
++ «constructor» CoworkerNameNotFoundException(name : string)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1528</x>
+      <y>880</y>
+      <w>352</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>CustomerNotFoundException
+--
+
+--
++ «constructor» CustomerNotFoundException(phoneNumber : string)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1512</x>
+      <y>752</y>
+      <w>392</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>MoreThanOneCoworkerNameFoundException
+--
+
+--
++ «constructor» MoreThanOneCoworkerNameFoundException(name : string)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1032</x>
+      <y>816</y>
+      <w>320</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>CoworkerNotFoundException
+--
+
+--
++ «constructor» CoworkerNotFoundException(coworkerId : int)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1024</x>
+      <y>752</y>
+      <w>336</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>CoworkerAlreadyExistsException
+--
+
+--
++ «constructor» CoworkerAlreadyExistsException(coworkerId : int)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1520</x>
+      <y>816</y>
+      <w>368</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>CustomerAlreadyExistsException
+--
+
+--
++ «constructor» CustomerAlreadyExistsException(phoneNumber : string)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1440</x>
+      <y>768</y>
+      <w>88</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;90.0;10.0;10.0;90.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1352</x>
+      <y>768</y>
+      <w>112</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>120.0;90.0;120.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1480</x>
+      <y>848</y>
+      <w>56</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;50.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1344</x>
+      <y>848</y>
+      <w>80</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>80.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1440</x>
+      <y>856</y>
+      <w>104</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0;110.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1352</x>
+      <y>856</y>
+      <w>112</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>120.0;10.0;120.0;60.0;10.0;60.0</additional_attributes>
   </element>
 </diagram>

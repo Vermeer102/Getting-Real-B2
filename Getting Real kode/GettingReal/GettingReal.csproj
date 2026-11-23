@@ -13,10 +13,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Getting Real\UC1.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
     <Resource Include="image-removebg-preview.png" />
   </ItemGroup>
 

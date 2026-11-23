@@ -3,8 +3,10 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Security.Cryptography.X509Certificates;
 using System.Text;
+using GettingReal.Exceptions;
+using GettingReal.Models;
 
-namespace UC1
+namespace GettingReal.ViewModels
 {
     public class CustomerController
     {

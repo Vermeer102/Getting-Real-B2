@@ -3,8 +3,8 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:UseCaseOneGUI"
-        xmlns:UC1="clr-namespace:UC1;assembly=UC1" x:Class="UseCaseOneGUI.RegisterCustomerDialog"
+        xmlns:local="clr-namespace:GettingReal.Views"
+        xmlns:UC1="clr-namespace:GettingReal.Models" x:Class="GettingReal.Views.RegisterCustomerDialog"
         mc:Ignorable="d"
         Title="RegisterCustomerDialog" Height="450" Width="600">
     <Window.Resources>

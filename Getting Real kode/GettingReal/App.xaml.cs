@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace UseCaseOneGUI
+namespace GettingReal
 {
     /// <summary>
     /// Interaction logic for App.xaml

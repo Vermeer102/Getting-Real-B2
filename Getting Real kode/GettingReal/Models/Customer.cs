@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace UC1
+namespace GettingReal.Models
 {
     public class Customer
     {

@@ -1,8 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using GettingReal.Exceptions;
 
-namespace UC1
+namespace GettingReal.Models
 {
     public class CustomerRepository : ICustomerRepository
     {

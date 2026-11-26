@@ -2,9 +2,8 @@
 using System.Collections.Generic;
 using System.Text;
 using System.Windows.Input;
-using UC1;
 
-namespace UseCaseOneGUI.ViewModels
+namespace GettingReal.ViewModels
 {
     public class RegisterRepairTaskViewModel
     {

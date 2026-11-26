@@ -2,10 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 using System.Windows.Input;
-using UC1;
-using UseCaseOneGUI.Models;
+using GettingReal.Models;
 
-namespace UseCaseOneGUI.ViewModels
+namespace GettingReal.ViewModels
 {
     public class SaveRepairTaskCommand : ICommand
     {

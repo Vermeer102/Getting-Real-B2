@@ -1,9 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-using UC1;
 
-namespace UseCaseOneGUI.Models
+namespace GettingReal.Models
 {
     public class RepairTask
     {

@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:GettingReal.Views"
         mc:Ignorable="d"
-        Title="Kunder" Height="800" Width="1100">
+        Title="Reparationsopgaver" Height="800" Width="1100">
     <Window.Resources>
         <Style TargetType="Button">
             <Style.Resources>
@@ -16,28 +16,22 @@
         </Style>
     </Window.Resources>
     <Grid>
-        <Label Content="Kunder" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="54,28,0,0" FontSize="18"/>
+        <Label Content="Reparationsopgaver" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="48,114,0,0" FontSize="18" FontWeight="Bold"/>
 
-        <DataGrid x:Name="dgShowListOfCustomers" AutoGenerateColumns="False" IsReadOnly="True"
-                  HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,68,0,0"
-                  Width="976" Height="536">
+        <DataGrid x:Name="dgShowListOfRepairTasks" AutoGenerateColumns="False" IsReadOnly="True"
+                  HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,153,0,0"
+                  Width="1004" Height="451">
             <DataGrid.Columns>
-                <DataGridTextColumn Header="Navn" Binding="{Binding Name}" Width="2*"/>
-                <DataGridTextColumn Header="Telefon nr" Binding="{Binding PhoneNumber}" Width="1.2*"/>
-                <DataGridTextColumn Header="Adresse" Binding="{Binding Address}" Width="2*"/>
-                <DataGridTextColumn Header="E-Mail" Binding="{Binding Email}" Width="2*"/>
-                <DataGridTextColumn Header="By" Binding="{Binding City}" Width="1.2*"/>
-                <DataGridTextColumn Header="Post nummer" Binding="{Binding PostalCode}" Width="*"/>
-                <DataGridTextColumn Header="Oprettet af (medarbejder)" Binding="{Binding CreatedBy}" Width="1.6*"/>
-                <DataGridTextColumn Header="Dato for oprettelse" Binding="{Binding DateOfCreation, StringFormat=d}" Width="1.2*"/>
+                <DataGridTextColumn Header="Sagsnr." Binding="{Binding CaseNumber}" Width="2*"/>
+                <DataGridTextColumn Header="Kunde" Binding="{Binding Customer.Name}" Width="1.2*"/>
+                <DataGridTextColumn Header="Mærke" Binding="{Binding Bike.Brand}" Width="2*"/>
+                <DataGridTextColumn Header="Model" Binding="{Binding Bike.Model}"  Width="2*"/>
+                <DataGridTextColumn Header="Indleveringsdato" Binding="{Binding DropOffDate}" Width="1.2*"/>
+                <DataGridTextColumn Header="Beskrivelse" Binding="{Binding Description}" Width="*"/>
             </DataGrid.Columns>
         </DataGrid>
-
-        <Button x:Name="btnUpdateCostumer" Content="Opdater kunde oplysninger"
-                HorizontalAlignment="Left" VerticalAlignment="Top" Margin="710,624,0,0"
-                Width="160" Height="40"/>
-        <Button x:Name="btnRegisterCustomer" Content="Registrer ny kunde"
-                HorizontalAlignment="Left" VerticalAlignment="Top" Margin="880,624,0,0"
-                Width="150" Height="40" Click="btnRegisterCustomer_Click"/>
+        <Button x:Name="btnRegisterCustomer" Content="Registrer kunde og opgave"
+                HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,635,0,0"
+                Width="263" Height="66" Click="btnRegisterCustomer_Click"/>
     </Grid>
 </Window>

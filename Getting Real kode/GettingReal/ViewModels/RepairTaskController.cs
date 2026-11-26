@@ -1,10 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-using UC1;
-using UseCaseOneGUI.Models;
+using GettingReal.Models;
 
-namespace UseCaseOneGUI.ViewModels
+namespace GettingReal.ViewModels
 {
     public class RepairTaskController
     {

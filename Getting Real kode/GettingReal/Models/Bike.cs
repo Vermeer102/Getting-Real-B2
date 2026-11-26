@@ -8,16 +8,8 @@ namespace GettingReal.Models
     {
         public string Brand { get; set; }
         public string Model { get; set; }
-        public string Color { get; set; }
-        public string SerialNumber { get; set; }
-        public Customer OwnedBy { get; }
-        public Bike(string brand, string model, string color, string serialNumber, Customer ownedBy)
-        {
-            Brand = brand;
-            Model = model;
-            Color = color;
-            SerialNumber = serialNumber;
-            OwnedBy = ownedBy;
-        }
+        public string Color { get; set;}
+        public string FrameNumber { get; set; }
+
     }
 }

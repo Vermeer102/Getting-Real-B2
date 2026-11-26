@@ -8,15 +8,8 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-<<<<<<<< HEAD:Getting Real kode/GettingReal/Views/MainWindow.xaml.cs
 using GettingReal.Models;
 using GettingReal.ViewModels;
-========
-using UC1;
-using UseCaseOneGUI.Models;
-using UseCaseOneGUI.ViewModels;
-using UseCaseOneGUI.Views;
->>>>>>>> UC2:Getting Real kode/UseCaseOneGUI/Views/MainWindow.xaml.cs
 
 namespace GettingReal.Views
 {

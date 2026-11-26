@@ -46,5 +46,9 @@ namespace GettingReal.ViewModels
         {
             return customerRepo.GetAllCustomers();
         }
+        public Customer GetCustomerByPhoneNumber(string phoneNumber)
+        {
+            return customerRepo.GetCustomerByPhoneNumber(phoneNumber);
+        }
     }
 }

@@ -9,6 +9,9 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using UC1;
+using UseCaseOneGUI.Models;
+using UseCaseOneGUI.ViewModels;
+using UseCaseOneGUI.Views;
 
 namespace UseCaseOneGUI
 {
@@ -19,35 +22,46 @@ namespace UseCaseOneGUI
     {
         //The controller is a field because it is used in the other methods too, the repositories are only needed in the constructor
         CustomerController customerController;
+        private RepairTaskController repairTaskController; 
         public MainWindow()
         {
             InitializeComponent();
+            RepairTaskRepository repairTaskRepository = new RepairTaskRepository();
+            repairTaskController = new RepairTaskController(repairTaskRepository);
+    
+
+            UpdateRepairTaskList();
+
             CustomerRepository customerRepository = new CustomerRepository();
             CoworkerRepository coworkerRepository = new CoworkerRepository();
+
             //Two coworkers and one customer are added from the start as test data
             coworkerRepository.AddCoworkerToList(new Coworker("Peter", 100));
             coworkerRepository.AddCoworkerToList(new Coworker("Anette", 200));
+
             customerController = new CustomerController(customerRepository, coworkerRepository);
+
             customerController.RegisterCustomer("Anette", "Per Petersen", "+45 12345678", "Perpetersen@email.dk", "Seebladsgade 1", 5000, "Odense C");
-            UpdateCustomerList();
+
             DataContext = customerController;
         }
 
         private void btnRegisterCustomer_Click(object sender, RoutedEventArgs e)
         {
-            RegisterCustomerDialog registerCustomerDialog = new RegisterCustomerDialog(customerController);
-            //ShowDialog is true when the customer is saved, then the list is updated
-            if (registerCustomerDialog.ShowDialog() == true)
-            {
-                UpdateCustomerList();
-            }
+            RegisterRepairTaskDialog dialog = new RegisterRepairTaskDialog(
+                customerController,
+                repairTaskController);
+
+            dialog.ShowDialog();
         }
         //Shows the customers in the datagrid
-        private void UpdateCustomerList()
+
+
+        private void UpdateRepairTaskList()
         {
-            dgShowListOfCustomers.ItemsSource = customerController.GetAllCustomers();
+            dgShowListOfRepairTasks.ItemsSource =
+            repairTaskController.GetAllRepairTasks();
         }
 
-      
     }
 }

@@ -44,5 +44,10 @@ namespace UC1
         {
             return customerRepo.GetAllCustomers();
         }
+
+        public Customer GetCustomerByPhoneNumber(string phoneNumber)
+        {
+            return customerRepo.GetCustomerByPhoneNumber(phoneNumber);
+        }
     }
 }

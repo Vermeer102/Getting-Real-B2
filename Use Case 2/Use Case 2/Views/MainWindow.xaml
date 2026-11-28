@@ -1,0 +1,65 @@
+﻿<Window x:Class="Use_Case_2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Reparationsopgaver"
+        Height="500"
+        Width="700"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,10">
+            <Image Source="/Images/Logo.png"
+       Height="100"
+       Stretch="Uniform"
+       HorizontalAlignment="Left"/>
+
+            <TextBlock Text="Reparationsopgaver"
+               FontSize="18"
+               FontWeight="Bold"
+               Margin="0,10,0,0"/>
+        </StackPanel>
+
+        <DataGrid x:Name="RepairTasksDataGrid"
+                  Grid.Row="1"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  CanUserAddRows="False">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Sagsnr."
+                                    Binding="{Binding CaseNumber}"/>
+
+                <DataGridTextColumn Header="Kunde"
+                                    Binding="{Binding Customer.Name}"/>
+
+                <DataGridTextColumn Header="Telefonnummer"
+                                    Binding="{Binding Customer.PhoneNumber}"/>
+
+                <DataGridTextColumn Header="Mærke"
+                                    Binding="{Binding Bike.Brand}"/>
+
+                <DataGridTextColumn Header="Model"
+                                    Binding="{Binding Bike.Model}"/>
+
+                <DataGridTextColumn Header="Indleveringsdato"
+                                    Binding="{Binding DropOffDate, StringFormat={}{0:dd-MM-yyyy}}"/>
+            </DataGrid.Columns>
+
+        </DataGrid>
+
+        <Button Grid.Row="2"
+                Content="Registrer kunde og opgave"
+                Width="200"
+                Height="45"
+                Margin="0,20,0,0"
+                HorizontalAlignment="Center"
+                Click="RegisterButton_Click"/>
+
+    </Grid>
+</Window>

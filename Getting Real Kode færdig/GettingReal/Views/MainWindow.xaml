@@ -1,0 +1,47 @@
+﻿<Window x:Class="GettingReal.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Vekto - Reparationsopgaver" Height="680" Width="1150" MinHeight="500" MinWidth="900"
+        Background="{StaticResource VektoBackground}" Icon="/Images/Logo.png"
+        FontFamily="Segoe UI" FontSize="14" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Style="{StaticResource HeaderBar}">
+            <DockPanel>
+                <Image Source="/Images/Logo.png" Height="64" DockPanel.Dock="Left"/>
+                <StackPanel VerticalAlignment="Center" Margin="20,0,0,0">
+                    <TextBlock Text="Reparationsopgaver" Style="{StaticResource PageTitle}"/>
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <DataGrid x:Name="dgShowListOfRepairTasks" Grid.Row="1" Margin="24,20,24,0" AutoGenerateColumns="False" IsReadOnly="True"
+                  SelectionChanged="dgShowListOfRepairTasks_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Sagsnr." Binding="{Binding CaseNumber}" Width="0.7*"/>
+                <DataGridTextColumn Header="Kunde" Binding="{Binding TaskBike.OwnedBy.Name}" Width="1.6*"/>
+                <DataGridTextColumn Header="Telefonnummer" Binding="{Binding TaskBike.OwnedBy.PhoneNumber}" Width="1.3*"/>
+                <DataGridTextColumn Header="Cykelmærke" Binding="{Binding TaskBike.Brand}" Width="1.3*"/>
+                <DataGridTextColumn Header="Dato" Binding="{Binding DateOfCreation, StringFormat=d}" Width="*"/>
+                <DataGridTextColumn Header="Status" Binding="{Binding StatusText}" Width="*"/>
+                <DataGridTextColumn Header="Oprettet af" Binding="{Binding CreatedBy}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <DockPanel Grid.Row="2" Margin="24,16,24,20">
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Left">
+                <Button x:Name="btnOpenCustomerList" Content="Kundeliste" Style="{StaticResource DarkButton}" Margin="0" Click="btnOpenCustomerList_Click"/>
+                <Button x:Name="btnOpenBikeList" Content="Cykelliste" Style="{StaticResource DarkButton}" Click="btnOpenBikeList_Click"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button x:Name="btnOpenRepairTask" Content="Se opgave" Style="{StaticResource SecondaryButton}" IsEnabled="False" Click="btnOpenRepairTask_Click"/>
+                <Button x:Name="btnOpenRegisterWindow" Content="+ Ny opgave" Click="btnOpenRegisterWindow_Click"/>
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</Window>

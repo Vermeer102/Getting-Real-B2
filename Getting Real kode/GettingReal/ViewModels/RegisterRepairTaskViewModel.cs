@@ -1,4 +1,5 @@
-﻿using System;
+﻿using GettingReal.Models;
+using System;
 using System.Collections.Generic;
 using System.Text;
 using System.Windows.Input;
@@ -35,6 +36,12 @@ namespace GettingReal.ViewModels
         public RepairTaskController RepairTaskController
         {
             get { return repairTaskController; }
+
+        }
+        //The coworkers are shown in the combobox, they come from the customer controller
+        public List<Coworker> Coworkers
+        {
+            get { return customerController.Coworkers; }
         }
 
         public RegisterRepairTaskViewModel(CustomerController customerController, RepairTaskController repairTaskController)

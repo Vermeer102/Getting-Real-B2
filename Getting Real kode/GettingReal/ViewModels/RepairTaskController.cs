@@ -7,6 +7,7 @@ namespace GettingReal.ViewModels
 {
     public class RepairTaskController
     {
+
         private RepairTaskRepository repairTaskRepository;
 
         public RepairTaskController(RepairTaskRepository repository)
@@ -28,7 +29,5 @@ namespace GettingReal.ViewModels
         {
             return repairTaskRepository.GetAll();
         }
-
-
     }
 }

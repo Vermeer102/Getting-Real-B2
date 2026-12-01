@@ -10,6 +10,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using GettingReal.ViewModels;
+using GettingReal.Models;
 
 namespace GettingReal.Views
 {

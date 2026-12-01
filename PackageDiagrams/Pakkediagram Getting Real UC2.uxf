@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>9</zoom_level>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>423</x>
+      <y>90</y>
+      <w>540</w>
+      <h>135</h>
+    </coordinates>
+    <panel_attributes>UI
+--
+MainWindow
+CustomerListWindow
+BikeListWindow
+RegisterRepairTaskDialog
+RepairTaskDialog</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>423</x>
+      <y>270</y>
+      <w>414</w>
+      <h>216</h>
+    </coordinates>
+    <panel_attributes>Application
+--
+CustomerController
+BikeController
+RepairTaskController
+
+CustomerRepository
+CoworkerRepository
+RepairTaskRepository
+BikeRepository
+
+ICustomerRepository
+ICoworkerRepository
+IRepairTaskRepository
+IBikeRepository</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>423</x>
+      <y>558</y>
+      <w>540</w>
+      <h>261</h>
+    </coordinates>
+    <panel_attributes>Domain
+--
+Customer
+Coworker
+Bike
+RepairTask
+
+RepairStatus
+
+CustomerAlreadyExistsException
+CustomerNotFoundException
+CoworkerAlreadyExistsException
+CoworkerNotFoundException
+BikeAlreadyExistsException
+BikeNotFoundException</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>549</x>
+      <y>216</y>
+      <w>27</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>549</x>
+      <y>477</y>
+      <w>27</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>10.0;90.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>900</x>
+      <y>216</y>
+      <w>27</w>
+      <h>378</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>10.0;400.0;10.0;10.0</additional_attributes>
+  </element>
+</diagram>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="15.1">
-  <zoom_level>8</zoom_level>
+  <zoom_level>4</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>424</x>
-      <y>440</y>
-      <w>280</w>
-      <h>80</h>
+      <x>404</x>
+      <y>220</y>
+      <w>140</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>Coworker
 --
@@ -21,10 +21,10 @@
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>968</x>
-      <y>144</y>
-      <w>184</w>
-      <h>80</h>
+      <x>676</x>
+      <y>72</y>
+      <w>92</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>* stands for: 
 createdByName:string, 
@@ -37,10 +37,10 @@ bg=white</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1216</x>
-      <y>528</y>
-      <w>64</w>
-      <h>24</h>
+      <x>800</x>
+      <y>264</y>
+      <w>32</w>
+      <h>12</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>10.0;10.0;60.0;10.0</additional_attributes>
@@ -48,10 +48,10 @@ bg=white</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>904</x>
-      <y>448</y>
-      <w>320</w>
-      <h>168</h>
+      <x>644</x>
+      <y>224</y>
+      <w>160</w>
+      <h>84</h>
     </coordinates>
     <panel_attributes>Customer
 --
@@ -74,9 +74,9 @@ bg=white</panel_attributes>
     <id>UMLClass</id>
     <coordinates>
       <x>384</x>
-      <y>248</y>
-      <w>472</w>
-      <h>104</h>
+      <y>124</y>
+      <w>236</w>
+      <h>52</h>
     </coordinates>
     <panel_attributes>CoworkerRepository
 --
@@ -91,10 +91,10 @@ bg=white</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>488</x>
-      <y>344</y>
-      <w>80</w>
-      <h>112</h>
+      <x>436</x>
+      <y>172</y>
+      <w>40</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=0..*
@@ -105,10 +105,10 @@ r1=- coworkers
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>888</x>
-      <y>256</y>
-      <w>544</w>
-      <h>120</h>
+      <x>636</x>
+      <y>128</y>
+      <w>272</w>
+      <h>60</h>
     </coordinates>
     <panel_attributes>CustomerRepository
 --
@@ -124,10 +124,10 @@ r1=- coworkers
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1056</x>
-      <y>368</y>
-      <w>80</w>
-      <h>96</h>
+      <x>720</x>
+      <y>184</y>
+      <w>40</w>
+      <h>48</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=0..*
@@ -137,10 +137,10 @@ r1=- customers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>512</x>
+      <x>448</x>
       <y>0</y>
-      <w>624</w>
-      <h>80</h>
+      <w>312</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>CustomerController
 --
@@ -154,10 +154,10 @@ r1=- customers</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1056</x>
-      <y>72</y>
-      <w>24</w>
-      <h>88</h>
+      <x>720</x>
+      <y>36</y>
+      <w>12</w>
+      <h>44</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
@@ -165,10 +165,10 @@ r1=- customers</panel_attributes>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>1264</x>
-      <y>496</y>
-      <w>184</w>
-      <h>80</h>
+      <x>824</x>
+      <y>248</y>
+      <w>92</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>* stands for: 
 createdBy:Coworker, 
@@ -181,10 +181,10 @@ bg=white</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1528</x>
-      <y>256</y>
-      <w>336</w>
-      <h>120</h>
+      <x>956</x>
+      <y>128</y>
+      <w>168</w>
+      <h>60</h>
     </coordinates>
     <panel_attributes>&lt;&lt;interface&gt;&gt;
 ICustomerRepository
@@ -201,10 +201,10 @@ ICustomerRepository
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>0</x>
-      <y>248</y>
-      <w>288</w>
-      <h>104</h>
+      <x>192</x>
+      <y>124</y>
+      <w>144</w>
+      <h>52</h>
     </coordinates>
     <panel_attributes>&lt;&lt;interface&gt;&gt;
 ICoworkerRepository
@@ -220,10 +220,10 @@ ICoworkerRepository
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1424</x>
-      <y>304</y>
-      <w>120</w>
-      <h>32</h>
+      <x>904</x>
+      <y>152</y>
+      <w>60</w>
+      <h>16</h>
     </coordinates>
     <panel_attributes>lt=.&gt;&gt;
 Implements</panel_attributes>
@@ -232,10 +232,10 @@ Implements</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>280</x>
-      <y>288</y>
-      <w>120</w>
-      <h>32</h>
+      <x>332</x>
+      <y>144</y>
+      <w>60</w>
+      <h>16</h>
     </coordinates>
     <panel_attributes>lt=.&gt;&gt;
 Implements</panel_attributes>
@@ -244,10 +244,10 @@ Implements</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>696</x>
-      <y>464</y>
-      <w>224</w>
-      <h>40</h>
+      <x>540</x>
+      <y>232</y>
+      <w>112</w>
+      <h>20</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=1
@@ -257,10 +257,10 @@ r1=+ CreatedBy</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>112</x>
-      <y>32</y>
-      <w>416</w>
-      <h>232</h>
+      <x>248</x>
+      <y>16</y>
+      <w>208</w>
+      <h>116</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=1
@@ -270,10 +270,10 @@ r1=+ CoworkerRepo</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1128</x>
-      <y>32</y>
-      <w>704</w>
-      <h>240</h>
+      <x>756</x>
+      <y>16</y>
+      <w>352</w>
+      <h>120</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=1
@@ -283,10 +283,10 @@ r1=- customerRepo {readOnly}</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>600</x>
-      <y>72</y>
-      <w>280</w>
-      <h>384</h>
+      <x>492</x>
+      <y>36</y>
+      <w>140</w>
+      <h>192</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=0..*
@@ -296,10 +296,10 @@ r1=+ Coworkers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1408</x>
-      <y>840</y>
-      <w>80</w>
-      <h>24</h>
+      <x>456</x>
+      <y>304</y>
+      <w>40</w>
+      <h>12</h>
     </coordinates>
     <panel_attributes>Exception</panel_attributes>
     <additional_attributes/>
@@ -307,10 +307,10 @@ r1=+ Coworkers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1024</x>
-      <y>880</y>
-      <w>336</w>
-      <h>56</h>
+      <x>168</x>
+      <y>240</y>
+      <w>168</w>
+      <h>28</h>
     </coordinates>
     <panel_attributes>CoworkerNameNotFoundException
 --
@@ -322,10 +322,10 @@ r1=+ Coworkers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1528</x>
-      <y>880</y>
-      <w>352</w>
-      <h>56</h>
+      <x>340</x>
+      <y>340</y>
+      <w>176</w>
+      <h>28</h>
     </coordinates>
     <panel_attributes>CustomerNotFoundException
 --
@@ -337,10 +337,10 @@ r1=+ Coworkers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1512</x>
-      <y>752</y>
-      <w>392</w>
-      <h>56</h>
+      <x>708</x>
+      <y>340</y>
+      <w>196</w>
+      <h>28</h>
     </coordinates>
     <panel_attributes>MoreThanOneCoworkerNameFoundException
 --
@@ -352,10 +352,10 @@ r1=+ Coworkers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1032</x>
-      <y>816</y>
-      <w>320</w>
-      <h>56</h>
+      <x>168</x>
+      <y>288</y>
+      <w>160</w>
+      <h>28</h>
     </coordinates>
     <panel_attributes>CoworkerNotFoundException
 --
@@ -367,10 +367,10 @@ r1=+ Coworkers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1024</x>
-      <y>752</y>
-      <w>336</w>
-      <h>56</h>
+      <x>168</x>
+      <y>340</y>
+      <w>168</w>
+      <h>28</h>
     </coordinates>
     <panel_attributes>CoworkerAlreadyExistsException
 --
@@ -382,10 +382,10 @@ r1=+ Coworkers</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1520</x>
-      <y>816</y>
-      <w>368</w>
-      <h>56</h>
+      <x>520</x>
+      <y>340</y>
+      <w>184</w>
+      <h>28</h>
     </coordinates>
     <panel_attributes>CustomerAlreadyExistsException
 --
@@ -397,67 +397,67 @@ r1=+ Coworkers</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1440</x>
-      <y>768</y>
-      <w>88</w>
-      <h>88</h>
+      <x>472</x>
+      <y>312</y>
+      <w>144</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>10.0;90.0;10.0;10.0;90.0;10.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0;340.0;60.0;340.0;70.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1352</x>
-      <y>768</y>
-      <w>112</w>
-      <h>88</h>
+      <x>472</x>
+      <y>312</y>
+      <w>12</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>120.0;90.0;120.0;10.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1480</x>
-      <y>848</y>
-      <w>56</w>
-      <h>24</h>
+      <x>472</x>
+      <y>312</y>
+      <w>320</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>10.0;10.0;50.0;10.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0;780.0;60.0;780.0;70.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1344</x>
-      <y>848</y>
-      <w>80</w>
-      <h>24</h>
+      <x>316</x>
+      <y>312</y>
+      <w>168</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>80.0;10.0;10.0;10.0</additional_attributes>
+    <additional_attributes>400.0;10.0;400.0;60.0;10.0;60.0;10.0;70.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1440</x>
-      <y>856</y>
-      <w>104</w>
+      <x>324</x>
+      <y>304</y>
+      <w>140</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>330.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>332</x>
+      <y>252</y>
+      <w>132</w>
       <h>64</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;60.0;110.0;60.0</additional_attributes>
-  </element>
-  <element>
-    <id>Relation</id>
-    <coordinates>
-      <x>1352</x>
-      <y>856</y>
-      <w>112</w>
-      <h>64</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>120.0;10.0;120.0;60.0;10.0;60.0</additional_attributes>
+    <additional_attributes>310.0;140.0;110.0;140.0;110.0;10.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>

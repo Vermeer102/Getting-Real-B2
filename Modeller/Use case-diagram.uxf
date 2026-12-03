@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLActor</id>
+    <coordinates>
+      <x>40</x>
+      <y>150</y>
+      <w>100</w>
+      <h>110</h>
+    </coordinates>
+    <panel_attributes>Medarbejder</panel_attributes>
+    <additional_attributes></additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>240</x>
+      <y>40</y>
+      <w>460</w>
+      <h>330</h>
+    </coordinates>
+    <panel_attributes>Systemets grænser
+halign=center
+valign=top</panel_attributes>
+    <additional_attributes></additional_attributes>
+  </element>
+  <element>
+    <id>UMLUseCase</id>
+    <coordinates>
+      <x>300</x>
+      <y>110</y>
+      <w>340</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>UC1: Registrer kunde</panel_attributes>
+    <additional_attributes></additional_attributes>
+  </element>
+  <element>
+    <id>UMLUseCase</id>
+    <coordinates>
+      <x>300</x>
+      <y>240</y>
+      <w>340</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>UC2: Registrer cykel og reparationsbehov</panel_attributes>
+    <additional_attributes></additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>80</x>
+      <y>135</y>
+      <w>230</w>
+      <h>55</h>
+    </coordinates>
+    <panel_attributes>lt=-</panel_attributes>
+    <additional_attributes>10.0;45.0;220.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>80</x>
+      <y>170</y>
+      <w>230</w>
+      <h>115</h>
+    </coordinates>
+    <panel_attributes>lt=-</panel_attributes>
+    <additional_attributes>10.0;10.0;220.0;105.0</additional_attributes>
+  </element>
+</diagram>
